@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Traduction française : yolateng0 (https://github.com/yolateng0)
+-->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation" >
+    <string name="app_name" translatable="false">Battery Plus</string>
+
+    <string name="app_theme">Thème de l\'application</string>
+    <string name="app_theme_amoled">Noir AMOLED</string>
+    <string name="app_theme_amoled_description">Économisez la batterie avec un look moderne et épuré</string>
+    <string name="app_theme_auto">Auto</string>
+    <string name="app_theme_dark">Sombre</string>
+    <string name="app_theme_light">Clair</string>
+    <string name="apply">Appliquer</string>
+    <string name="battery_full_summary">Débranchez votre chargeur pour préserver la santé de la batterie.</string>
+    <string name="battery_full_title">Batterie complètement chargée</string>
+    <string name="battery_high_threshold">Seuil de batterie haute</string>
+    <string name="battery_high_threshold_description">Alerte lorsque la batterie atteint %s pendant la charge. Appuyez ici pour modifier.</string>
+    <string name="battery_level">Niveau de batterie</string>
+    <string name="battery_low_summary">Branchez le chargeur pour éviter l\'arrêt de l\'appareil.</string>
+    <string name="battery_low_threshold">Seuil de batterie faible</string>
+    <string name="battery_low_threshold_description">Alerte lorsque la batterie descend sous %s. Appuyez ici pour modifier.</string>
+    <string name="battery_low_title">"Batterie faible (%s)"</string>
+    <string name="battery_not_found_message">Aucune batterie détectée</string>
+    <string name="battery_status_charging">En charge</string>
+    <string name="battery_status_cold">Froide</string>
+    <string name="battery_status_dead">Hors service</string>
+    <string name="battery_status_full">Pleine</string>
+    <string name="battery_status_not_charging">Ne charge pas</string>
+    <string name="battery_status_overheat">Surchauffe</string>
+    <string name="battery_status_overvoltage">Surtension</string>
+    <string name="battery_status_good">Bonne</string>
+    <string name="battery_status_unavailable_message">Impossible de lire l\'état de la batterie.</string>
+    <string name="battery_status_unknown">Inconnu</string>
+    <string name="battery_status_unspecified">Défaillance non spécifiée</string>
+    <string name="cancel">Annuler</string>
+    <string name="capacity">Capacité</string>
+    <string name="capacity_design_input_message">Appuyez ici pour saisir la capacité nominale officielle de votre téléphone en mAh (généralement indiquée dans les caractéristiques de l\'appareil).</string>
+    <string name="capacity_design_input_title">Capacité nominale de la batterie (mAh)</string>
+    <string name="capacity_design_summary">Votre batterie conserve actuellement %s de sa capacité nominale d\'origine</string>
+    <string name="capacity_summary">Affiche la capacité ou le niveau de stockage d\'énergie de la batterie en milliampères-heures (mAh). Elle est calculée à partir du compteur de charge du système et des paramètres de niveau de batterie, et reflète la capacité de charge absolue plutôt qu\'un pourcentage.</string>
+    <string name="charging_summary">Estime le temps restant avant que la batterie atteigne 100&#160;% de sa capacité lorsqu\'elle est branchée. Il est calculé dynamiquement en suivant les augmentations positives du pourcentage au fil du temps écoulé, selon une formule de moyenne glissante (elapsedMs / increase) multipliée par le nombre de points de pourcentage restants jusqu\'à la charge complète.</string>
+    <string name="charging_status_ac">Secteur : chargeur mural</string>
+    <string name="charging_status_usb">Charge USB</string>
+    <string name="charging_status_wireless">Charge sans fil</string>
+    <string name="copyright_text" translatable="false">Copyright: © 2026 sunilpaulmathew</string>
+    <string name="current">Courant</string>
+    <string name="current_summary">Mesure le flux électrique entrant ou sortant de la batterie en milliampères (mA). Les valeurs positives indiquent de l\'énergie qui entre pendant la charge, tandis que les valeurs négatives représentent la consommation d\'énergie. Cette valeur est obtenue directement via l\'API BatteryManager du système Android.</string>
+    <string name="developer_contact">Contacter le développeur</string>
+    <string name="developer_contact_description">Besoin d\'aide ou un retour à partager ? Contactez le développeur</string>
+    <string name="discharging">Décharge</string>
+    <string name="discharging_summary">Estime la durée pendant laquelle la batterie tiendra avant l\'extinction complète de l\'appareil. Elle est calculée en suivant les baisses continues du pourcentage au fil du temps écoulé, en lissant les résultats avec un facteur de pondération glissant, puis en multipliant le pourcentage actuel par le taux de consommation.</string>
+    <string name="exit">Quitter</string>
+    <string name="exit_confirmation_toast">Appuyez de nouveau sur Retour pour quitter Battery Plus…</string>
+    <string name="general">Général</string>
+    <string name="health">Santé</string>
+    <string name="health_summary">Reflète l\'état physique général et le niveau de dégradation de la cellule de la batterie (p. ex. Bonne, Surchauffe, Hors service). Il est lu directement à partir des indicateurs d\'état de santé fournis par l\'environnement d\'exécution Android.</string>
+    <string name="initializing_Status">Initialisation du moniteur de batterie…</string>
+    <string name="miscellaneous">Divers</string>
+    <string name="notification_content">Détails de la notification</string>
+    <string name="notification_content_description">Choisissez les statistiques et mesures de la batterie à afficher dans votre notification en direct.</string>
+    <string name="notification_start">Afficher la notification en direct</string>
+    <string name="notification_start_description">Affiche les statistiques de la batterie en temps réel dans la barre de notification et vous alerte lorsque la batterie est faible ou complètement chargée.</string>
+    <string name="permission_denied_notification">L\'autorisation de notification a été refusée. Appuyez de nouveau sur le bouton pour réessayer, ou activez les notifications manuellement dans Infos sur l\'appli > Notifications.</string>
+    <string name="permission_denied_title">Autorisation requise</string>
+    <string name="power">Puissance</string>
+    <string name="power_summary">Reflète en temps réel le taux de consommation ou de fourniture d\'énergie totale en watts (W). Il est calculé en multipliant le courant actif (converti en ampères) par la tension actuelle du système.</string>
+    <string name="privacy_policy">Politique de confidentialité</string>
+    <string name="privacy_policy_description">Votre vie privée compte : en savoir plus</string>
+    <string name="remaining_time">Temps restant</string>
+    <string name="reset">Réinitialiser</string>
+    <string name="settings">Paramètres</string>
+    <string name="source_code">Code source</string>
+    <string name="source_code_description">Découvrez comment fonctionne Battery Plus — open source et transparent</string>
+    <string name="start_on_boot">Démarrer au démarrage de l\'appareil</string>
+    <string name="start_on_boot_description">Reprend automatiquement la surveillance de la batterie et les notifications à l\'allumage de votre appareil. Nécessite que la notification en direct soit activée.</string>
+    <string name="status">État</string>
+    <string name="status_analyzing">Analyse en cours…</string>
+    <string name="stop">Arrêter</string>
+    <string name="tap_to_full_metrics">Appuyez pour voir toutes les mesures</string>
+    <string name="tap_to_modify_status">Appuyez pour modifier la valeur actuelle</string>
+    <string name="technology">Technologie</string>
+    <string name="technology_summary">Identifie la composition chimique interne de la cellule de votre batterie, par exemple Li-ion (lithium-ion) ou Li-poly. Elle est récupérée sous forme de chaîne de caractères directement à partir des données d\'identification matérielle du système.</string>
+    <string name="temperature">Température</string>
+    <string name="temperature_summary">Surveille l\'état thermique interne du bloc-batterie afin de protéger contre la surchauffe et de préserver la durée de vie du matériel. Cette valeur provient directement des capteurs thermiques de l\'appareil via les diffusions (broadcast intents) de la batterie du système.</string>
+    <string name="time_to_empty_summary">~%s restant avant la prochaine charge</string>
+    <string name="time_to_full_charge_summary">~%s restant avant la charge complète</string>
+    <string name="translations">Traductions</string>
+    <string name="translations_description">Contribuer à la traduction de l\'application</string>
+    <string name="user_interface">Interface utilisateur</string>
+    <string name="voltage">Tension</string>
+    <string name="voltage_summary">Indique la différence de potentiel électrique alimentant le matériel de votre appareil, mesurée en volts (V). Elle varie naturellement à la hausse ou à la baisse selon le niveau de la batterie et la charge du système, et est lue directement à partir des diffusions système de la batterie.</string>
+</resources>
