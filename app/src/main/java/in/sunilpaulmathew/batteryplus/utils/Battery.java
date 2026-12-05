@@ -114,14 +114,21 @@ public class Battery {
             data.add(new StatusEntry(R.drawable.ic_temperature, context.getString(R.string.temperature), String.format(Locale.getDefault(), "%.1f°C", tempC)));
         }
 
-        // 5. Technology & Health
+        // 5. Technology & Health & context
         String tech = batteryStatus.getStringExtra(BatteryManager.EXTRA_TECHNOLOGY);
         int health = batteryStatus.getIntExtra(BatteryManager.EXTRA_HEALTH, -1);
         if (tech == null || tech.trim().isEmpty()) {
             tech = context.getString(R.string.battery_status_unknown);
         }
         data.add(new StatusEntry(R.drawable.ic_technology, context.getString(R.string.technology), tech));
-        data.add(new StatusEntry(R.drawable.ic_heart, context.getString(R.string.health), decodeHealth(health, context)));
+        
+        String healthText = decodeHealth(health, context);
+        int cycles = getCycleCount(batteryStatus);
+        if (cycles > 0) {
+        healthText = context.getString(R.string.health_with_cycles, healthText,
+            context.getResources().getQuantityString(R.plurals.charge_cycles, cycles, cycles));
+        }
+        data.add(new StatusEntry(R.drawable.ic_heart, context.getString(R.string.health), healthText));
 
         return data;
     }
@@ -315,7 +322,13 @@ public class Battery {
 
         return "a min";
     }
-
+    public static int getCycleCount(Intent batteryStatus) {
+        if (batteryStatus != null && Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+        return batteryStatus.getIntExtra(BatteryManager.EXTRA_CYCLE_COUNT, -1);
+        }
+        return -1;
+}
+    
     public static String decodeHealth(int health, Context context) {
         switch (health) {
             case BatteryManager.BATTERY_HEALTH_GOOD:
