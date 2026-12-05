@@ -90,4 +90,5 @@
     <string name="user_interface">Interface utilisateur</string>
     <string name="voltage">Tension</string>
     <string name="voltage_summary">Indique la différence de potentiel électrique alimentant le matériel de votre appareil, mesurée en volts (V). Elle varie naturellement à la hausse ou à la baisse selon le niveau de la batterie et la charge du système, et est lue directement à partir des diffusions système de la batterie.</string>
+    <string name="health_with_cycles">%1$s • %2$s</string> <plurals name="charge_cycles">  <item quantity="one">%d cycle de charge</item>  <item quantity="other">%d cycles de charge</item> </plurals>
 </resources>

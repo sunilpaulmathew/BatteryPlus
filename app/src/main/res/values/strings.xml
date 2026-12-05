@@ -86,4 +86,5 @@
     <string name="user_interface">User interface</string>
     <string name="voltage">Voltage</string>
     <string name="voltage_summary">Indicates the electric potential difference powering your device\'s hardware, measured in volts (V). It naturally fluctuates up or down depending on the battery level and system load, and is read straight from system battery broadcasts.</string>
+    <string name="health_with_cycles">%1$s • %2$s</string> <plurals name="charge_cycles"> <item quantity="one">%d charge cycle</item> <item quantity="other">%d charge cycles</item> </plurals>
 </resources>
