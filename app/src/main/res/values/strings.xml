@@ -35,6 +35,12 @@
     <string name="capacity_design_input_title">Battery Design Capacity (mAh)</string>
     <string name="capacity_design_summary">Your battery is currently holding %s of its original design capacity</string>
     <string name="capacity_summary">Shows the battery\'s capacity or energy storage level in milliampere-hours (mAh). It is calculated from the system\'s charge counter and battery level parameters, reflecting the absolute charge capacity rather than a percentage.</string>
+    <string name="charge_cycles">Charge cycles</string>
+    <string name="charge_cycles_summary">Indicates the total number of full charge and discharge equivalents the battery has completed over its lifespan. One cycle equals using 100% of the battery’s capacity, even across multiple partial charges.</string>
+    <plurals name="charge_cycles_value">
+        <item quantity="one">%d cycle</item>
+        <item quantity="other">%d cycles</item>
+    </plurals>
     <string name="charging_summary">Estimates the remaining time until the battery reaches 100% capacity while plugged in. It is calculated dynamically by tracking positive percentage increments over elapsed time, using a rolling average formula (elapsedMs / increase) multiplied by the remaining percentage points to full.</string>
     <string name="charging_status_ac">AC: Wall Charging</string>
     <string name="charging_status_usb">USB Charging</string>
@@ -86,5 +92,4 @@
     <string name="user_interface">User interface</string>
     <string name="voltage">Voltage</string>
     <string name="voltage_summary">Indicates the electric potential difference powering your device\'s hardware, measured in volts (V). It naturally fluctuates up or down depending on the battery level and system load, and is read straight from system battery broadcasts.</string>
-    <string name="health_with_cycles">%1$s • %2$s</string> <plurals name="charge_cycles"> <item quantity="one">%d charge cycle</item> <item quantity="other">%d charge cycles</item> </plurals>
 </resources>

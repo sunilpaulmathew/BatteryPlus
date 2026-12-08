@@ -82,6 +82,8 @@ public class StatusEntry implements Serializable {
             hexColor = dark ? "#B0BEC5" : "#455A64";
         } else if (this.iconRes == R.drawable.ic_heart) {
             hexColor = dark ? "#CE93D8" : "#7B1FA2";
+        } else if (this.iconRes == R.drawable.ic_cycles) {
+            hexColor = dark ? "#81C784" : "#2E7D32";
         } else {
             hexColor = dark ? "#FFFFFF" : "#000000";
         }
@@ -103,6 +105,8 @@ public class StatusEntry implements Serializable {
             return R.string.technology_summary;
         } else if (this.iconRes == R.drawable.ic_heart) {
             return R.string.health_summary;
+        } else if (this.iconRes == R.drawable.ic_cycles) {
+            return R.string.charge_cycles_summary;
         } else {
             return R.string.capacity_summary;
         }

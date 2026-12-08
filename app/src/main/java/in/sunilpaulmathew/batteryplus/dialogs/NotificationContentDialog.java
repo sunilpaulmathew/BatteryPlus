@@ -65,7 +65,8 @@ public class NotificationContentDialog extends MaterialAlertDialogBuilder {
                 "pref_show_capacity",
                 "pref_show_temperature",
                 "pref_show_technology",
-                "pref_show_health"
+                "pref_show_health",
+                "pref_show_cycles"
         };
     }
 
@@ -78,7 +79,8 @@ public class NotificationContentDialog extends MaterialAlertDialogBuilder {
                 context.getString(R.string.capacity),
                 context.getString(R.string.temperature),
                 context.getString(R.string.technology),
-                context.getString(R.string.health)
+                context.getString(R.string.health),
+                context.getString(R.string.charge_cycles)
         };
     }
 

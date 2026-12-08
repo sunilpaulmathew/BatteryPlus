@@ -205,6 +205,8 @@ public class BatteryMonitorService extends Service {
             sb.append(getString(R.string.technology)).append(": ").append(description).append("\n");
         } else if (icon == R.drawable.ic_heart && Utils.getBoolean("pref_show_health", true, this)) {
             sb.append(getString(R.string.health)).append(": ").append(description).append("\n");
+        } else if (icon == R.drawable.ic_cycles && Utils.getBoolean("pref_show_cycles", true, this)) {
+            sb.append(getString(R.string.charge_cycles)).append(": ").append(description).append("\n");
         }
     }
 
