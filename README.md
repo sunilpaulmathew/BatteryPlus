@@ -2,7 +2,7 @@
 
 ![Battery Plus](Screenshot.png?raw=true)
 
-[![](https://img.shields.io/badge/Battery%20Plus-v0.7-green)](https://play.google.com/store/apps/details?id=in.sunilpaulmathew.batteryplus)
+[![](https://img.shields.io/badge/Battery%20Plus-v0.8-green)](https://play.google.com/store/apps/details?id=in.sunilpaulmathew.batteryplus)
 ![](https://img.shields.io/github/languages/top/sunilpaulmathew/BatteryPlus)
 ![](https://img.shields.io/github/contributors/sunilpaulmathew/BatteryPlus)
 ![](https://img.shields.io/github/license/sunilpaulmathew/BatteryPlus)

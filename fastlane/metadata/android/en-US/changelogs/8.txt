@@ -1,0 +1,2 @@
+* View your battery charge cycles right on the main screen
+* Added French and Traditional Chinese translations

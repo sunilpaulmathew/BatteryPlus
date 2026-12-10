@@ -6,6 +6,12 @@ include_in_header: true
 
 <h2 style="color: blue">What's New</h2>
 
+<h3 style="color: green">v0.8</h3>
+- View your battery charge cycles right on the main screen
+- Added French and Traditional Chinese translations.
+
+<hr>
+
 <h3 style="color: green">v0.7</h3>
 - Improved displaying bottom sheet dialogues in landscape mode.
 - Fixed a crash when opening links without a supported app installed.
